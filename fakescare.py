@@ -6,7 +6,7 @@ import time
 import sys
 import keyboard 
 import pywinstyles
-
+print("This is a fake scareware program for educational purposes only.  It does not download any real viruses or malware.  It only opens a bunch of windows.")
 
 def makepopup():
     root = tk.Tk()
