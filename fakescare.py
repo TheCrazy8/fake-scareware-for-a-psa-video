@@ -31,6 +31,7 @@ def makepopup():
     root.deiconify()  # Show the main window
     root.title("Virus Alert!")
     root.configure(bg="red")
+    print("Press 'esc' to stop the fake scareware.")
     while True:
         x = random.randint(0, root.winfo_screenwidth() - 200)
         y = random.randint(0, root.winfo_screenheight() - 100)
